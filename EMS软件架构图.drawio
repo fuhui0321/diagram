@@ -200,19 +200,19 @@
           <mxGeometry height="36.6" width="107.38539898132426" x="353.2003395585738" y="233.2" as="geometry" />
         </mxCell>
         <mxCell id="tWvuuD-49sGy5XE3C95i-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="DB" vertex="1">
-          <mxGeometry height="138" width="78.1" x="475.23" y="160" as="geometry" />
+          <mxGeometry height="138" width="78.1" x="925.23" y="-53.5" as="geometry" />
         </mxCell>
         <mxCell id="tWvuuD-49sGy5XE3C95i-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SQLite" vertex="1">
-          <mxGeometry height="36.6" width="58.57385398981324" x="484.9915110356536" y="187.45" as="geometry" />
+          <mxGeometry height="36.6" width="58.57385398981324" x="934.9915110356536" y="-26.05000000000001" as="geometry" />
         </mxCell>
         <mxCell id="tWvuuD-49sGy5XE3C95i-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Config&lt;/div&gt;&lt;div&gt;Json File&lt;/div&gt;" vertex="1">
-          <mxGeometry height="36.6" width="58.57385398981324" x="484.9915110356536" y="233.2" as="geometry" />
+          <mxGeometry height="36.6" width="58.57385398981324" x="934.9915110356536" y="19.69999999999999" as="geometry" />
         </mxCell>
         <mxCell id="tWvuuD-49sGy5XE3C95i-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OTA" vertex="1">
           <mxGeometry height="27.45" width="107.38539898132426" x="572.8522920203734" y="268.65" as="geometry" />
         </mxCell>
         <mxCell id="tWvuuD-49sGy5XE3C95i-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Daemon App" vertex="1">
-          <mxGeometry height="35.26" width="78.1" x="475.09" y="302.74" as="geometry" />
+          <mxGeometry height="35.26" width="78.1" x="925.0899999999999" y="89.24000000000001" as="geometry" />
         </mxCell>
         <mxCell id="tWvuuD-49sGy5XE3C95i-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Time Sync" vertex="1">
           <mxGeometry height="36.6" width="107.38539898132426" x="353.2003395585738" y="278.95" as="geometry" />
@@ -220,26 +220,35 @@
         <mxCell id="aoO8w_xtNYREDllr1Nt--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6666FF;strokeColor=#006EAF;fontColor=#ffffff;fillStyle=solid;gradientColor=#CCE5FF;" value="协议转发总线" vertex="1">
           <mxGeometry height="21" width="575.76" x="114.24" y="604" as="geometry" />
         </mxCell>
-        <mxCell id="JqmhOjaaM19_uqQSOVVG-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" value="本地部署" vertex="1">
-          <mxGeometry height="130" width="185" x="190" y="770" as="geometry" />
-        </mxCell>
-        <mxCell id="JqmhOjaaM19_uqQSOVVG-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据缓存" vertex="1">
-          <mxGeometry height="25" width="60" x="970" y="176" as="geometry" />
-        </mxCell>
-        <mxCell id="cfYEgXa5b00pTFR_0qSr-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="DAQ Config Paser" vertex="1">
-          <mxGeometry height="40" width="80" x="970" y="113" as="geometry" />
-        </mxCell>
-        <mxCell id="cfYEgXa5b00pTFR_0qSr-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Write Buffer" vertex="1">
-          <mxGeometry height="29" width="80" x="960" y="-170" as="geometry" />
-        </mxCell>
-        <mxCell id="uhTGmeFOMPWmyR7ODIJO-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;SCADA数据采集模块&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;通讯协议驱动模块&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;EMS服务功能模块&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;EMS能量控制模块&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;EMS配置管理平台模块&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, &amp;quot;Noto Sans&amp;quot;, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;基础功能模块&lt;/span&gt;" vertex="1">
-          <mxGeometry height="130" width="170" x="890" y="510" as="geometry" />
+        <mxCell id="JqmhOjaaM19_uqQSOVVG-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" value="EMS监控系统" vertex="1">
+          <mxGeometry height="410.8" width="630" x="900" y="-141" as="geometry" />
         </mxCell>
         <mxCell id="2LZs0tXYmK6RbcP9X3Jq-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Tools&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="178" width="107.39" x="-9.29" y="160" as="geometry" />
         </mxCell>
         <mxCell id="2LZs0tXYmK6RbcP9X3Jq-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sys Config Tool" vertex="1">
           <mxGeometry height="36.6" width="90" y="186.3" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#b0e3e6;strokeColor=#0e8088;" value="组态平台" vertex="1">
+          <mxGeometry height="227" width="102" x="910" y="-103.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="图形组态" vertex="1">
+          <mxGeometry height="30" width="86" x="917" y="-72.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据绑定" vertex="1">
+          <mxGeometry height="30" width="86" x="917" y="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="动画功能" vertex="1">
+          <mxGeometry height="30" width="86" x="917" y="-37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="国产操作系统适配" vertex="1">
+          <mxGeometry height="30" width="202" x="918" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="国产关系数据库适配" vertex="1">
+          <mxGeometry height="30" width="202" x="917" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="1WYrGjEuwUh7lnMdMdeQ-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="国产时序数据库适配" vertex="1">
+          <mxGeometry height="30" width="202" x="918" y="520" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
@@ -478,7 +487,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Y-t4IPL97S17ALsLViR6" name="前置&amp;SCADA架构">
-    <mxGraphModel dx="1679" dy="1639" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1849" dy="1733" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1054,7 +1063,7 @@
           <mxGeometry height="44.12" width="110" x="930" y="580.88" as="geometry" />
         </mxCell>
         <mxCell id="I_3bVGrevH4wnUJybuaL-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=top;" value="Data" vertex="1">
-          <mxGeometry height="75.2" width="147.7" x="89.30000000000001" y="859.75" as="geometry" />
+          <mxGeometry height="75.2" width="147.7" x="1093" y="1130" as="geometry" />
         </mxCell>
         <mxCell id="I_3bVGrevH4wnUJybuaL-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;MPSC Ring Buffer&lt;/div&gt;&lt;div&gt;Consumer&lt;/div&gt;" vertex="1">
           <mxGeometry height="29" width="130" x="770" y="876" as="geometry" />
