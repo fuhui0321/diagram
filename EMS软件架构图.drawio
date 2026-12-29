@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="8">
+<mxfile host="app.diagrams.net" pages="9">
   <diagram name="软件架构" id="cmYdW-KwAcN8iq6mTffT">
     <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="0" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" background="none" math="0" shadow="0">
       <root>
@@ -1596,6 +1596,59 @@
         </mxCell>
         <mxCell id="TJfTgfx056eqxD58hVeL-91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontFamily=Microsoft YaHei;fontSize=14;" value="驾驶舱大屏" vertex="1">
           <mxGeometry height="30" width="100" x="1026" y="991.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="xymw_Iycq4Quq03ZmUA-" name="C/S方案">
+    <mxGraphModel dx="1406" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;" value="配置系统&lt;div&gt;B/S架构&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="200" x="50" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="图形化组态" vertex="1">
+          <mxGeometry height="40" width="120" x="90" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="电站配置" vertex="1">
+          <mxGeometry height="40" width="120" x="90" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="配置管理平台" vertex="1">
+          <mxGeometry height="50" width="120" x="90" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="保留现在系统的配置功能" vertex="1">
+          <mxGeometry height="30" width="160" x="70" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-7" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+          <mxGeometry height="80" width="60" x="370" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;" value="&lt;div&gt;运行系统&lt;/div&gt;C/S架构系统" vertex="1">
+          <mxGeometry height="300" width="200" x="530" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="电站配置数据&lt;div&gt;数据库/文件&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="350" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-11" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="290" as="sourcePoint" />
+            <mxPoint x="350" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-12" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="445" y="290" as="sourcePoint" />
+            <mxPoint x="515" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="写入" vertex="1">
+          <mxGeometry height="30" width="50" x="280" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="读取" vertex="1">
+          <mxGeometry height="30" width="50" x="440" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="R7I8hFc9P7ypfKA2alUl-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="采用c++/QT技术栈" vertex="1">
+          <mxGeometry height="30" width="120" x="570" y="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
