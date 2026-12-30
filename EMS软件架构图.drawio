@@ -1601,7 +1601,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="xymw_Iycq4Quq03ZmUA-" name="C/S方案">
-    <mxGraphModel dx="1849" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1406" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1650,8 +1650,17 @@
         <mxCell id="R7I8hFc9P7ypfKA2alUl-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="采用c++/QT技术栈" vertex="1">
           <mxGeometry height="30" width="120" x="570" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="R7I8hFc9P7ypfKA2alUl-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 1px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%&lt;span style=&quot;text-align: center; text-indent: 0in; background-color: transparent; font-size: 16pt; font-family: Calibri; color: black;&quot;&gt;Electron&lt;/span&gt;&lt;span style=&quot;text-align: center; text-indent: 0in; background-color: transparent; font-size: 16pt; font-family: 微软雅黑; color: black;&quot;&gt;封装&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;%3D%22text%3Bhtml%3D1%3BwhiteSpace%3Dwrap%3BstrokeColor%3Dnone%3BfillColor%3Dnone%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3Brounded%3D0%3Bautosize%3D1%3Bresizable%3D0%3B%22%20value%3D%22%E4%BF%9D%E7%95%99%E7%8E%B0%E5%9C%A8%E7%B3%BB%E7%BB%9F%E7%9A%84%E9%85%8D%E7%BD%AE%E5%8A%9F%E8%83%BD%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2230%22%20width%3D%22160%22%20x%3D%2270%22%20y%3D%22380%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;br&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="450" x="-170" y="600" as="geometry" />
+        <mxCell id="5C8BwnHUe-c0VRd_GfN9-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="UI层&lt;div&gt;QT QML&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="170" x="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="5C8BwnHUe-c0VRd_GfN9-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="业务逻辑层&lt;br&gt;&lt;div&gt;c++&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="170" x="550" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="5C8BwnHUe-c0VRd_GfN9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据采集&lt;div&gt;SCADA/FES&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="170" x="550" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="5C8BwnHUe-c0VRd_GfN9-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="服务层&lt;div&gt;历史、报警、AGC、AGV&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="170" x="550" y="310" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
