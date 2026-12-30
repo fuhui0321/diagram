@@ -1656,10 +1656,10 @@
         <mxCell id="5C8BwnHUe-c0VRd_GfN9-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据接口层&lt;div&gt;实时、报警、历史数据&lt;br&gt;&lt;div&gt;&lt;div&gt;c++&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="170" x="550" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="5C8BwnHUe-c0VRd_GfN9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据采集&lt;div&gt;SCADA/FES&lt;/div&gt;" vertex="1">
+        <mxCell id="5C8BwnHUe-c0VRd_GfN9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFFF;" value="数据采集&lt;div&gt;SCADA/FES&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="170" x="550" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="5C8BwnHUe-c0VRd_GfN9-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="服务层&lt;div&gt;历史、报警、AGC、AGV&lt;/div&gt;" vertex="1">
+        <mxCell id="5C8BwnHUe-c0VRd_GfN9-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFFF;" value="服务层&lt;div&gt;历史、报警、AGC、AGV&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="170" x="550" y="310" as="geometry" />
         </mxCell>
       </root>
